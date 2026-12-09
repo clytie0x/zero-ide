@@ -1,8 +1,8 @@
 # zero-ide
 
-ตัวรันโค้ด C และ C++ บนเว็บ คู่กับเว็บบทเรียน [zero-index](https://zero.teerapat.codes/) ไว้เป็นทางสำรองให้น้องที่ติดตั้ง Code::Blocks ไม่สำเร็จ คอมไพล์และรันในเบราว์เซอร์ของผู้เรียนเองทั้งหมด ไม่มีเซิร์ฟเวอร์รันโค้ด
+ตัวรันโค้ด C และ C++ บนเว็บ คู่กับเว็บบทเรียน [zero-index](https://zero.teerapat.org/) ไว้เป็นทางสำรองให้น้องที่ติดตั้ง Code::Blocks ไม่สำเร็จ คอมไพล์และรันในเบราว์เซอร์ของผู้เรียนเองทั้งหมด ไม่มีเซิร์ฟเวอร์รันโค้ด
 
-- เว็บ https://ide.teerapat.codes/ (GitHub Pages ขึ้นด้วย Actions ทุกครั้งที่ push เข้า `main`)
+- เว็บ https://ide.teerapat.org/ (GitHub Pages ขึ้นด้วย Actions ทุกครั้งที่ push เข้า `main`)
 - สถานะ active เริ่ม 28 ต.ค. 2569
 
 ## ใช้งานในเครื่อง
@@ -49,7 +49,7 @@ npm run serve     # เปิด dist/ ที่ http://localhost:8723/
 
 ## ลิงก์แชร์
 
-`https://ide.teerapat.codes/#lang=c&code=<A>&in=<B>` โดย `<A>` กับ `<B>` คือข้อความ UTF-8 ที่บีบด้วย deflate แบบ raw แล้วเข้ารหัส base64url ไม่มี `=` ท้าย `lang` เป็น `c` หรือ `cpp` ส่วน `in` ไม่ใส่ก็ได้ ฝั่ง Python สร้างได้ด้วย
+`https://ide.teerapat.org/#lang=c&code=<A>&in=<B>` โดย `<A>` กับ `<B>` คือข้อความ UTF-8 ที่บีบด้วย deflate แบบ raw แล้วเข้ารหัส base64url ไม่มี `=` ท้าย `lang` เป็น `c` หรือ `cpp` ส่วน `in` ไม่ใส่ก็ได้ ฝั่ง Python สร้างได้ด้วย
 
 ```python
 import base64, zlib
@@ -60,5 +60,5 @@ code = base64.urlsafe_b64encode(c.compress(src.encode()) + c.flush()).rstrip(b"=
 ## ขึ้นเว็บ
 
 1. repo `clytie0x/zero-ide` ตั้ง Pages เป็น GitHub Actions
-2. DNS ของ teerapat.codes (name.com) เพิ่ม CNAME `ide` ชี้ไป `clytie0x.github.io`
-3. ใน Settings > Pages ใส่ custom domain `ide.teerapat.codes` แล้วติ๊ก Enforce HTTPS
+2. DNS ของ teerapat.org (Cloudflare) เพิ่ม CNAME `ide` ชี้ไป `clytie0x.github.io` แบบ DNS only (ไม่ผ่าน proxy)
+3. ใน Settings > Pages ใส่ custom domain `ide.teerapat.org` แล้วติ๊ก Enforce HTTPS

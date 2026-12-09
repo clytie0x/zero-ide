@@ -13,7 +13,7 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const SRC = path.join(ROOT, 'src');
 const DIST = path.join(ROOT, 'dist');
 const CLANG_PKG = path.join(ROOT, 'node_modules/@yowasp/clang');
-const DOMAIN = 'ide.teerapat.codes';
+const DOMAIN = 'ide.teerapat.org';
 
 const hex = (buf: crypto.BinaryLike, n: number) => crypto.createHash('sha256').update(buf).digest('hex').slice(0, n);
 const sri = (buf: crypto.BinaryLike) => 'sha384-' + crypto.createHash('sha384').update(buf).digest('base64');
